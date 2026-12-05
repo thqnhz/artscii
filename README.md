@@ -25,19 +25,17 @@ Download the binary from the `Release` tab or [Build from source](#build-from-so
 
 Examples images and outputs can be found in [examples](./examples/) directory.
 
-Use `cat` tool to see the color!!!
-
 > Because the height of a font is often twice or more than its width.
 > You will need to tweak the dimension to make the output looks good.
 >
 > Site note: If you specify output flag, nothing will be printed out.
 
-| Image | Command used |
+| Image | View with curl |
 |-------|--------------|
-| <a href="./examples/HappyFish.jpg"><img src="./examples/HappyFish.jpg" width=512></a> | `cargo run -- ./examples/HappyFish.jpg -ddc -o ./examples/HappyFish.txt` |
-| <a href="./examples/lena.bmp"><img src="./examples/lena.bmp" width=512></a> | `cargo run -- ./examples/lena.bmp -o ./examples/lena.txt` |
-| <a href="./examples/lena_color_512.tif"><img src="./examples/lena_color_512.tif" width=512></a> | `cargo run -- ./examples/lena_color_512.tif -c partial --dimension 80x32 -o ./examples/lena_color_512.txt` |
-| <a href="./examples/tulips.png"><img src="./examples/tulips.png" width=512></a> | `cargo run -- ./examples/tulips.png --width 69 -dc -o ./examples/tulips.txt` |
+| <a href="./examples/HappyFish.jpg"><img src="./examples/HappyFish.jpg" width=512></a> | `curl -sL https://raw.githubusercontent.com/thqnhz/artscii/refs/heads/master/examples/HappyFish.txt` |
+| <a href="./examples/lena.bmp"><img src="./examples/lena.bmp" width=512></a> | `curl -sL https://raw.githubusercontent.com/thqnhz/artscii/refs/heads/master/examples/lena.txt` |
+| <a href="./examples/lena_color_512.tif"><img src="./examples/lena_color_512.tif" width=512></a> | `curl -sL https://raw.githubusercontent.com/thqnhz/artscii/refs/heads/master/examples/lena_color_512.txt` |
+| <a href="./examples/tulips.png"><img src="./examples/tulips.png" width=512></a> | `curl -sL https://raw.githubusercontent.com/thqnhz/artscii/refs/heads/master/examples/tulips.txt` |
 
 ## Build from source
 

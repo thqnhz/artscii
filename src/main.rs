@@ -244,8 +244,8 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
     // The glyph sets are from https://inkmeascii.com/blog/best-ascii-characters/
     artscii.charset = match args.detailed {
         0 => ".:-=+*#%@".to_string(),
-        1 => "_.,-=+:;cba!?0123456789$W#@".to_string(),
-        _ => ".'`^\",:;Il!i><~+_-?][}{1)(|\\/tfjrxnuvczXYUJCLQ0OZmwqpdbkhao*#MW&8%B@$".to_string(),
+        1 => "_.,-=+:;cba!?0123456789W#@".to_string(),
+        _ => ".'`^\",:;Il!i><~+_-?][}{1)(|\\/tfjrxnuvczXYUJCLQ0OZmwqpdbkhao*#MW&8%B@".to_string(),
     };
 
     artscii.image = image::ImageReader::open(&args.image)?.decode()?.to_rgb8();
